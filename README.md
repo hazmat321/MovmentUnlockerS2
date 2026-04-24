@@ -6,7 +6,7 @@
   <br>
 </h1>
 
-<h3 align=center>FallenMovementUnlocker</h3>
+<h3 align=center>MovmentUnlockerS2</h3>
 
 <div align=center>
   <a href="https://discord.gg/fallen">
@@ -30,7 +30,7 @@
 
 ## About
 
-<b>FallenMovementUnlocker</b> is a Movement Unlocker plugin ported to SwiftlyS2 from <a href="https://github.com/Source2ZE" target="_blank">Source2ZE's</a> <a href="https://github.com/Source2ZE/MovementUnlocker" target="_blank">MovementUnlocker</a>. Developed using the <a href="https://swiftlys2.net/" target="_blank">Swiftlys2</a> framework; FallenMovementUnlocker is ported and maintained by "Slime" and "Damien" of the development team of <a href="https://fallen-networks.com/" target="_blank">Fallen-Networks</a>, a gaming community.
+<b>MovmentUnlockerS2</b> is a Movement Unlocker plugin ported to SwiftlyS2 from <a href="https://github.com/Source2ZE" target="_blank">Source2ZE's</a> <a href="https://github.com/Source2ZE/MovementUnlocker" target="_blank">MovementUnlocker</a>. Developed using the <a href="https://swiftlys2.net/" target="_blank">Swiftlys2</a> framework; MovmentUnlockerS2 is ported and maintained by "Slime" and "Damien" of the development team of <a href="https://fallen-networks.com/" target="_blank">Fallen-Networks</a>, a gaming community.
 
 ## Features
 

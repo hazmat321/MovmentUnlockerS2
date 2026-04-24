@@ -3,7 +3,7 @@
 		<TargetFramework>net10.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<AssemblyName>FallenMovementUnlocker</AssemblyName>
+		<AssemblyName>MovmentUnlockerS2</AssemblyName>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<AssemblyVersion>1.0.0</AssemblyVersion>
 		<OutputPath>$(MSBuildThisFileDirectory)build/</OutputPath>
