@@ -41,6 +41,15 @@ Removes the max speed limitation from players on the ground to feel like CS:S. N
 - Open the repository in whatever .NET IDE you like (e.g., Visual Studio, Visual Studio Code).
 - Build the repository and find the output DLL and resources will be placed in the `build/` directory.
 
+## CS2 update compatibility
+
+Version 1.0.1 includes the Linux fix for the 2026-09-22 CS2 update from
+[Source2ZE commit 4ea3794](https://github.com/Source2ZE/MovementUnlocker/commit/4ea3794248f961fd0fbdccf893c49f7c7436572d).
+The new signature starts with `76 ? F3 0F 51 C0`; the patch changes only the
+first byte to `EB`, preserving the existing branch displacement. Update both
+`resources/gamedata/signatures.jsonc` and `resources/gamedata/patches.jsonc`
+together with the plugin, then restart the server. Windows entries are unchanged.
+
 ## Installation
 
 - Install the plugin the way you would typical swiftly plugins.
